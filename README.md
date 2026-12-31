@@ -69,9 +69,8 @@ The dashboard helps analyze sales performance, identify popular sports categorie
 - Data Visualization
 - Business Intelligence
 ---
-
 ## Dashboard Preview
-![Decathlon Sales & Customer Analytics Dashboard](excel project photo.jpeg)
+![Decathlon Sales & Customer Analytics Dashboard](./excel%20project%20photo.jpeg)
 ### Dashboard Highlights
 - Sales and order performance.
 - Total customer analysis.
